@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen background: a soft violet/pink glow at the top that fades into black. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="270"
+        android:centerY="0.35"
+        android:startColor="@color/hoshi_glow"
+        android:centerColor="@color/hoshi_black"
+        android:endColor="@color/hoshi_black" />
+</shape>

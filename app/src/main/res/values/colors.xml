@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hoshi palette for the XML screens. The same colors are repeated in ui/theme/Color.kt for Compose. -->
+<resources>
+    <color name="hoshi_black">#FF0B0B0F</color>       <!-- App background -->
+    <color name="hoshi_surface">#FF1C1C24</color>     <!-- Cards, search bar and bottom bar -->
+    <color name="hoshi_lime">#FFD2F65A</color>        <!-- Main accent: score, active tab -->
+    <color name="hoshi_violet">#FFB9A7F7</color>      <!-- Secondary accent -->
+    <color name="hoshi_pink">#FFF4A6CB</color>        <!-- Secondary accent -->
+    <color name="hoshi_glow">#FF2A1838</color>        <!-- Violet/pink glow at the top of the background -->
+    <color name="hoshi_white">#FFFFFFFF</color>       <!-- Main text -->
+    <color name="hoshi_gray">#FF9C9CA8</color>        <!-- Secondary text -->
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hoshi_black">#FF0B0B0F</color>
+    <color name="hoshi_glow">#FF2A1838</color>
+    <color name="hoshi_gray">#FF9C9CA8</color>
+    <color name="hoshi_lime">#FFD2F65A</color>
+    <color name="hoshi_pink">#FFF4A6CB</color>
+    <color name="hoshi_surface">#FF1C1C24</color>
+    <color name="hoshi_violet">#FFB9A7F7</color>
+    <color name="hoshi_white">#FFFFFFFF</color>
+    <string name="add_favorite">Add to Favorites</string>
+    <string name="app_name">Hoshi</string>
+    <string name="cd_anime_poster">Anime poster</string>
+    <string name="cd_back">Back</string>
+    <string name="detail_episodes">Episodes</string>
+    <string name="detail_genres">Genres</string>
+    <string name="detail_no_genres">No genres available.</string>
+    <string name="detail_no_synopsis">No synopsis available.</string>
+    <string name="detail_status">Status</string>
+    <string name="detail_synopsis">Synopsis</string>
+    <string name="detail_unknown">Unknown</string>
+    <string name="empty_search">No anime found.</string>
+    <string name="error_anime_not_found">Anime not found.</string>
+    <string name="error_connection">Connection error. Check your internet connection.</string>
+    <string name="error_server">The server is not responding. Try again later.</string>
+    <string name="error_unexpected">An unexpected error occurred.</string>
+    <string name="explore_subtitle">Discover the most popular anime</string>
+    <string name="explore_title">Hoshi</string>
+    <string name="favorites_empty">You haven\'t saved any anime yet.</string>
+    <string name="favorites_subtitle">Available offline</string>
+    <string name="favorites_title">Favorites</string>
+    <string name="nav_explore">Explore Anime</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="remove_favorite">Remove from Favorites</string>
+    <string name="score_format">★ %1$s</string>
+    <string name="search_hint">Search anime by name</string>
+    <string name="splash_subtitle">Your anime universe</string>
+    <style name="ShapeAppearance.Hoshi.Poster" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+    <style name="TextAppearance.Hoshi.Subtitle" parent="">
+        <item name="android:textColor">@color/hoshi_gray</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="TextAppearance.Hoshi.Title" parent="">
+        <item name="android:textColor">@color/hoshi_white</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Theme.Hoshi" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/hoshi_lime</item>
+        <item name="colorOnPrimary">@color/hoshi_black</item>
+        <item name="colorSecondary">@color/hoshi_violet</item>
+        <item name="colorOnSecondary">@color/hoshi_black</item>
+        <item name="android:colorBackground">@color/hoshi_black</item>
+        <item name="android:windowBackground">@color/hoshi_black</item>
+        <item name="colorSurface">@color/hoshi_surface</item>
+        <item name="colorOnSurface">@color/hoshi_white</item>
+        <item name="colorOnSurfaceVariant">@color/hoshi_gray</item>
+    </style>
+    <style name="Widget.Hoshi.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/hoshi_lime</item>
+    </style>
+</resources>

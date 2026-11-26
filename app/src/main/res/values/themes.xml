@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App theme (dark only) with the Hoshi palette. Used by the XML screens and the BottomNavigationView. -->
+<resources>
+
+    <style name="Theme.Hoshi" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/hoshi_lime</item>
+        <item name="colorOnPrimary">@color/hoshi_black</item>
+        <item name="colorSecondary">@color/hoshi_violet</item>
+        <item name="colorOnSecondary">@color/hoshi_black</item>
+        <item name="android:colorBackground">@color/hoshi_black</item>
+        <item name="android:windowBackground">@color/hoshi_black</item>
+        <item name="colorSurface">@color/hoshi_surface</item>
+        <item name="colorOnSurface">@color/hoshi_white</item>
+        <item name="colorOnSurfaceVariant">@color/hoshi_gray</item>
+    </style>
+
+    <!-- Lime circle behind the selected tab icon in the bottom bar -->
+    <style name="Widget.Hoshi.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/hoshi_lime</item>
+    </style>
+
+    <!-- Rounded corners of the posters in the list -->
+    <style name="ShapeAppearance.Hoshi.Poster" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+
+    <!-- Screen titles ("Hoshi", "Favorites") -->
+    <style name="TextAppearance.Hoshi.Title" parent="">
+        <item name="android:textColor">@color/hoshi_white</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Text under the titles -->
+    <style name="TextAppearance.Hoshi.Subtitle" parent="">
+        <item name="android:textColor">@color/hoshi_gray</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+</resources>

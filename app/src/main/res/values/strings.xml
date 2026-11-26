@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Every text shown in the app, in one place (used by the XML layouts, the ViewModels and Compose). -->
+<resources>
+    <string name="app_name">Hoshi</string>
+
+    <!-- Splash -->
+    <string name="splash_subtitle">Your anime universe</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_explore">Explore Anime</string>
+    <string name="nav_favorites">Favorites</string>
+
+    <!-- Explore screen -->
+    <string name="explore_title">Hoshi</string>
+    <string name="explore_subtitle">Discover the most popular anime</string>
+    <string name="search_hint">Search anime by name</string>
+
+    <!-- Favorites screen -->
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_subtitle">Available offline</string>
+    <string name="favorites_empty">You haven\'t saved any anime yet.</string>
+
+    <!-- List row -->
+    <string name="score_format">★ %1$s</string>
+    <string name="cd_anime_poster">Anime poster</string>
+
+    <!-- Detail screen -->
+    <string name="detail_genres">Genres</string>
+    <string name="detail_synopsis">Synopsis</string>
+    <string name="detail_episodes">Episodes</string>
+    <string name="detail_status">Status</string>
+    <string name="detail_unknown">Unknown</string>
+    <string name="detail_no_synopsis">No synopsis available.</string>
+    <string name="detail_no_genres">No genres available.</string>
+    <string name="add_favorite">Add to Favorites</string>
+    <string name="remove_favorite">Remove from Favorites</string>
+    <string name="cd_back">Back</string>
+
+    <!-- Messages and errors -->
+    <string name="empty_search">No anime found.</string>
+    <string name="error_connection">Connection error. Check your internet connection.</string>
+    <string name="error_server">The server is not responding. Try again later.</string>
+    <string name="error_unexpected">An unexpected error occurred.</string>
+    <string name="error_anime_not_found">Anime not found.</string>
+</resources>
